@@ -158,13 +158,22 @@ class _CitoyenHomeScreenState extends State<CitoyenHomeScreen> {
                 child: const Text('En 30 secondes', style: TextStyle(color: Color(0xFFDDA63A), fontSize: 11.5, fontWeight: FontWeight.w700)),
               ),
               const SizedBox(height: 12),
-              const Row(
+              Row(
                 children: [
-                  Expanded(
+                  const Expanded(
                     child: Text('Un problème\nde propreté ?',
                         style: TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.w800, height: 1.15)),
                   ),
-                  Icon(Icons.recycling, color: Color(0xFF9FE0BE), size: 52),
+                  Container(
+                    width: 72,
+                    height: 72,
+                    padding: const EdgeInsets.all(8),
+                    decoration: BoxDecoration(
+                      color: Colors.white.withOpacity(0.10),
+                      shape: BoxShape.circle,
+                    ),
+                    child: Image.asset('assets/images/bottle_hero_figma.png', fit: BoxFit.contain),
+                  ),
                 ],
               ),
               const SizedBox(height: 8),
